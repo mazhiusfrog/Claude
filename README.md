@@ -2,6 +2,7 @@
 
 Skills and configuration for Claude Code, shared across all projects.
 Website work lives in a separate repo: github.com/mazhiusfrog/webdesign
+Project status, open issues and where everything lives: `webdesign/docs/PROJECT.md`.
 
 - `skills/` – installed skills (see `skills/SOURCES.md` for origin and licenses)
 - `agents/` – custom agents (subagents)
