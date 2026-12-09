@@ -1,0 +1,126 @@
+{
+  "demo": true,
+  "site_url": "https://example.com",
+  "theme": { "accent": "#f59e0b" },
+  "form_action": "",
+  "business": {
+    "name": "Varžtas",
+    "tagline": { "lt": "Autoservisas", "en": "Car service" },
+    "phone": "+37060000000",
+    "phone_display": "+370 600 00000",
+    "email": "info@example.com",
+    "street": "Pavyzdžio g. 12",
+    "city": "Vilnius",
+    "postal": "LT-00000",
+    "country": "LT",
+    "map_query": "Vilnius",
+    "founded": 2009,
+    "rating": 4.9,
+    "review_count": 127
+  },
+  "meta": {
+    "title": {
+      "lt": "Varžtas – autoservisas Vilniuje | Diagnostika ir remontas",
+      "en": "Varžtas – car service in Vilnius | Diagnostics and repair"
+    },
+    "description": {
+      "lt": "Automobilių diagnostika, tepalų keitimas, stabdžių ir variklio remontas Vilniuje. Kaina suderinama iš anksto, 12 mėn. garantija.",
+      "en": "Car diagnostics, oil changes, brake and engine repair in Vilnius. Price agreed upfront, 12-month warranty."
+    }
+  },
+  "hero": {
+    "eyebrow": { "lt": "Autoservisas Vilniuje · nuo 2009 m.", "en": "Car service in Vilnius · since 2009" },
+    "title": { "lt": "Patikimas automobilio remontas be staigmenų sąskaitoje", "en": "Reliable car repair with no surprises on the bill" },
+    "lead": {
+      "lt": "Diagnostika, techninė priežiūra ir remontas visų markių automobiliams. Kainą suderiname prieš pradėdami darbus.",
+      "en": "Diagnostics, servicing and repairs for all makes. We agree the price before any work begins."
+    },
+    "badge": { "lt": "12 mėn. garantija darbams", "en": "12-month warranty on work" }
+  },
+  "services": {
+    "title": { "lt": "Paslaugos", "en": "Services" },
+    "lead": { "lt": "Nuo kasdienės priežiūros iki sudėtingo remonto.", "en": "From routine servicing to major repairs." },
+    "items": [
+      {
+        "icon": "diagnostics",
+        "title": { "lt": "Kompiuterinė diagnostika", "en": "Computer diagnostics" },
+        "text": { "lt": "Greitai nustatome gedimą ir paaiškiname, ką reikia taisyti, o ką galima atidėti.", "en": "We find the fault fast and explain what needs fixing now and what can wait." },
+        "price": 25
+      },
+      {
+        "icon": "oil",
+        "title": { "lt": "Tepalų ir filtrų keitimas", "en": "Oil and filter change" },
+        "text": { "lt": "Kokybiški tepalai ir originalūs ar lygiaverčiai filtrai. Užtrunka apie 30 min.", "en": "Quality oil and OEM or equivalent filters. Takes about 30 minutes." },
+        "price": 35
+      },
+      {
+        "icon": "brakes",
+        "title": { "lt": "Stabdžių remontas", "en": "Brake repair" },
+        "text": { "lt": "Trinkelių, diskų ir stabdžių skysčio keitimas, sistemos patikra.", "en": "Pads, discs and brake fluid replacement, full system check." },
+        "price": 40
+      },
+      {
+        "icon": "tire",
+        "title": { "lt": "Padangų montavimas", "en": "Tyre fitting" },
+        "text": { "lt": "Sezoninis padangų keitimas, balansavimas ir saugojimas.", "en": "Seasonal tyre changes, balancing and storage." },
+        "price": 30
+      },
+      {
+        "icon": "ac",
+        "title": { "lt": "Kondicionierių pildymas", "en": "Air conditioning service" },
+        "text": { "lt": "Sistemos patikra, dezinfekcija ir freono papildymas.", "en": "System check, disinfection and refrigerant top-up." },
+        "price": 45
+      },
+      {
+        "icon": "wrench",
+        "title": { "lt": "Variklio ir važiuoklės remontas", "en": "Engine and suspension repair" },
+        "text": { "lt": "Paskirstymo diržai, sankabos, pakaba ir kiti sudėtingesni darbai.", "en": "Timing belts, clutches, suspension and other major work." },
+        "price": null
+      }
+    ]
+  },
+  "why": {
+    "title": { "lt": "Kodėl vairuotojai renkasi mus", "en": "Why drivers choose us" },
+    "items": [
+      { "icon": "tag", "title": { "lt": "Kaina iš anksto", "en": "Price agreed upfront" }, "text": { "lt": "Jokių papildomų darbų be jūsų sutikimo.", "en": "No extra work without your approval." } },
+      { "icon": "shield", "title": { "lt": "12 mėn. garantija", "en": "12-month warranty" }, "text": { "lt": "Garantija taikoma ir darbams, ir detalėms.", "en": "We guarantee both the work and the parts." } },
+      { "icon": "clock", "title": { "lt": "Remontas laiku", "en": "On-time repairs" }, "text": { "lt": "Dauguma darbų atliekami tą pačią dieną.", "en": "Most jobs are done the same day." } },
+      { "icon": "check", "title": { "lt": "Patyrę meistrai", "en": "Experienced mechanics" }, "text": { "lt": "Daugiau nei 15 metų patirtis su visomis markėmis.", "en": "Over 15 years of experience with all makes." } }
+    ]
+  },
+  "process": {
+    "title": { "lt": "Kaip dirbame", "en": "How it works" },
+    "items": [
+      { "title": { "lt": "Užsiregistruokite", "en": "Book a slot" }, "text": { "lt": "Paskambinkite arba užpildykite formą. Darbo metu atsakome per valandą.", "en": "Call or fill in the form. We reply within an hour during opening hours." } },
+      { "title": { "lt": "Diagnostika", "en": "Diagnosis" }, "text": { "lt": "Apžiūrime automobilį ir nustatome gedimo priežastį.", "en": "We inspect the car and find the cause of the problem." } },
+      { "title": { "lt": "Suderiname kainą", "en": "Agree the price" }, "text": { "lt": "Gaunate aiškią sąmatą ir patys nusprendžiate, ką taisyti.", "en": "You get a clear quote and decide what gets fixed." } },
+      { "title": { "lt": "Atsiimate automobilį", "en": "Pick up your car" }, "text": { "lt": "Paaiškiname, kas padaryta, ir grąžiname senas detales, jei norite.", "en": "We explain what was done and return the old parts if you like." } }
+    ]
+  },
+  "reviews": {
+    "title": { "lt": "Ką sako klientai", "en": "What customers say" },
+    "items": [
+      { "name": "Tomas K.", "text": { "lt": "Greitai rado gedimą, kurio kitur negalėjo nustatyti. Kaina tokia, kokia buvo sutarta.", "en": "They quickly found a fault other garages couldn't. The price was exactly what we agreed." } },
+      { "name": "Rasa M.", "text": { "lt": "Patogu užsiregistruoti, automobilį grąžino tą pačią dieną. Rekomenduoju!", "en": "Easy to book and I had my car back the same day. Recommended!" } },
+      { "name": "Andrius P.", "text": { "lt": "Sąžiningi meistrai: pasakė, kad stabdžių dar nereikia keisti. Grįšiu dar ne kartą.", "en": "Honest mechanics: they told me my brakes didn't need replacing yet. I'll be back." } }
+    ]
+  },
+  "faq": {
+    "title": { "lt": "Dažni klausimai", "en": "Frequently asked questions" },
+    "items": [
+      { "q": { "lt": "Ar reikia registruotis iš anksto?", "en": "Do I need to book in advance?" }, "a": { "lt": "Rekomenduojame, bet skubiais atvejais stengiamės priimti ir be registracijos.", "en": "We recommend it, but we try to fit in urgent cases without a booking." } },
+      { "q": { "lt": "Ar galiu atsivežti savo detales?", "en": "Can I bring my own parts?" }, "a": { "lt": "Taip, tačiau tokiu atveju garantija taikoma tik darbams.", "en": "Yes, though in that case the warranty covers the labour only." } },
+      { "q": { "lt": "Kokias markes aptarnaujate?", "en": "Which makes do you service?" }, "a": { "lt": "Visų markių lengvuosius automobilius ir mikroautobusus iki 3,5 t.", "en": "Cars and vans up to 3.5 t of all makes." } },
+      { "q": { "lt": "Kaip galiu atsiskaityti?", "en": "How can I pay?" }, "a": { "lt": "Grynaisiais, banko kortele arba pavedimu (įmonėms).", "en": "Cash, card, or bank transfer for companies." } }
+    ]
+  },
+  "contact": {
+    "title": { "lt": "Registracija ir kontaktai", "en": "Booking and contact" },
+    "lead": { "lt": "Palikite užklausą ir susisieksime su jumis darbo metu.", "en": "Leave a request and we'll get back to you during opening hours." },
+    "hours": [
+      { "days": { "lt": "Pirmadienis–penktadienis", "en": "Monday–Friday" }, "time": "08:00–18:00", "schema": "Mo-Fr 08:00-18:00" },
+      { "days": { "lt": "Šeštadienis", "en": "Saturday" }, "time": "09:00–14:00", "schema": "Sa 09:00-14:00" },
+      { "days": { "lt": "Sekmadienis", "en": "Sunday" }, "time": null }
+    ]
+  }
+}
