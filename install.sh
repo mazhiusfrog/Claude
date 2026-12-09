@@ -1,17 +1,24 @@
 #!/usr/bin/env bash
-# Link every skill in ./skills into ~/.claude/skills so Claude Code can use it in all projects.
-# Safe to re-run. Never overwrites a real (non-link) folder of the same name.
+# Link skills (./skills/*) into ~/.claude/skills and agents (./agents/*.md) into ~/.claude/agents,
+# so Claude Code can use them in all projects. Safe to re-run. Never overwrites a real file/folder.
 set -euo pipefail
-SRC="$(cd "$(dirname "$0")" && pwd)/skills"
-DEST="$HOME/.claude/skills"
-mkdir -p "$DEST"
-for dir in "$SRC"/*/; do
-  name="$(basename "$dir")"
-  target="$DEST/$name"
-  if [ -e "$target" ] && [ ! -L "$target" ]; then
-    echo "skip  $name (a real folder already exists at $target)"
-    continue
+ROOT="$(cd "$(dirname "$0")" && pwd)"
+
+link() {  # link <source> <destination>
+  local src="$1" dest="$2" name
+  name="$(basename "$dest")"
+  if [ -e "$dest" ] && [ ! -L "$dest" ]; then
+    echo "skip  $name (a real file/folder already exists at $dest)"
+    return
   fi
-  ln -sfn "${dir%/}" "$target"
+  ln -sfn "$src" "$dest"
   echo "link  $name"
+}
+
+mkdir -p "$HOME/.claude/skills" "$HOME/.claude/agents"
+for dir in "$ROOT"/skills/*/; do
+  link "${dir%/}" "$HOME/.claude/skills/$(basename "$dir")"
+done
+for file in "$ROOT"/agents/*.md; do
+  [ -e "$file" ] && link "$file" "$HOME/.claude/agents/$(basename "$file")"
 done

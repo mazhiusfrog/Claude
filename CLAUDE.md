@@ -9,5 +9,5 @@ Holds skills and Claude Code configuration shared across projects. Client websit
 - After changes: commit and push to `main`. Never commit secrets.
 
 ## Skills
-- Skills live in `skills/<name>/`; `./install.sh` links them into `~/.claude/skills`.
+- Skills live in `skills/<name>/`, agents in `agents/<name>.md`; `./install.sh` links them into `~/.claude/`.
 - Before adding a skill from the internet: clone into a scratch folder, read every file, check for scripts, network calls and hidden text, record source, commit and license in `skills/SOURCES.md`.

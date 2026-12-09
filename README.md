@@ -4,10 +4,13 @@ Skills and configuration for Claude Code, shared across all projects.
 Website work lives in a separate repo: github.com/mazhiusfrog/webdesign
 
 - `skills/` – installed skills (see `skills/SOURCES.md` for origin and licenses)
-- `install.sh` – links every skill into `~/.claude/skills` (re-run after adding one)
+- `agents/` – custom agents (subagents)
+- `install.sh` – links skills into `~/.claude/skills` and agents into `~/.claude/agents` (re-run after adding one)
 
-| Skill | Use for |
+| Skill / agent | Use for |
 |---|---|
+| **site-project** (coordinator skill) | Runs a client website job: brief → structure → design → content → build → review → delivery, tracked in `clients/<slug>/STATUS.md` |
+| **site-reviewer** (agent) | Independent read-only review of a built site; reports blockers/majors/minors and a verdict |
 | frontend-design | Distinctive visual design for new sites |
 | web-design-guidelines | Reviewing UI code against interface guidelines |
 | web-quality-audit, performance, core-web-vitals, accessibility, seo, best-practices | Pre-delivery quality checks (Lighthouse areas) |
