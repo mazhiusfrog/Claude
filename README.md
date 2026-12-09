@@ -1,26 +1,16 @@
-# Local business websites
+# Claude agent setup
 
-Bilingual (LT/EN) static websites for small local businesses, built from one template.
+Skills and configuration for Claude Code, shared across all projects.
+Website work lives in a separate repo: github.com/mazhiusfrog/webdesign
 
-## Layout
-- `template/` – shared design: `style.css`, `main.js`, `ui.json` (generic LT/EN labels)
-- `clients/<slug>/site.json` – one client's content (business info, services, hours, reviews...)
-- `clients/<slug>/assets/` – optional images, copied as-is
-- `build.py` – generates `dist/<slug>/` (LT at `/`, EN at `/en/`)
+- `skills/` – installed skills (see `skills/SOURCES.md` for origin and licenses)
+- `install.sh` – links every skill into `~/.claude/skills` (re-run after adding one)
 
-## Use
-```bash
-./preview.sh                       # build + serve the demo at http://localhost:8000
-./preview.sh <slug> 8001           # another client / port
-python3 build.py clients/<slug>    # build only
-```
-
-## New client
-Copy `clients/demo-autoservisas` to `clients/<new-slug>`, edit `site.json`
-(set `"demo": false`, real contacts, `site_url`, accent colour), then build.
-
-The booking form opens the visitor's email app unless `form_action` is set to a form
-backend URL (e.g. Formspree, Web3Forms).
-
-Each site includes SEO basics: meta description, canonical + hreflang, Open Graph,
-schema.org `AutoRepair` JSON-LD, mobile sticky call bar.
+| Skill | Use for |
+|---|---|
+| frontend-design | Distinctive visual design for new sites |
+| web-design-guidelines | Reviewing UI code against interface guidelines |
+| web-quality-audit, performance, core-web-vitals, accessibility, seo, best-practices | Pre-delivery quality checks (Lighthouse areas) |
+| seo-audit, schema, site-architecture | SEO, structured data, page structure and URLs |
+| copywriting, cro | Page copy and conversion |
+| cold-email | Outreach to prospective clients |
