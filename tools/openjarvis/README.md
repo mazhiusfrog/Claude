@@ -9,9 +9,9 @@ Close the window to stop. CLI: new PowerShell, `jarvis` (chat), `jarvis ask "...
 
 ## Setup facts
 - Code: `%LOCALAPPDATA%\OpenJarvis\src` (git clone, uv venv, Python 3.13). Shim: `%LOCALAPPDATA%\OpenJarvis\bin\jarvis.cmd`.
-- Config: `C:\Users\User\.openjarvis\config.toml`: engine ollama, `default_model = "qwen3:8b"`, `security.profile = "personal"`,
+- Config: `C:\Users\User\.openjarvis\config.toml`: engine ollama, `default_model = "qwen3.5:9b-q4_K_M"`, `security.profile = "personal"`,
   analytics off. Backup of the generated one: `config.toml.bak`.
-- Ollama on Windows (winget). Models: qwen3:8b (5.2 GB, fits the RTX 3050 8 GB), qwen3.5:2b (installer's starter).
+- Ollama on Windows (winget). Model: qwen3.5:9b-q4_K_M (6.6 GB; at 16K context runs 86% GPU / 14% CPU, ~1 min first answer). Older qwen3:8b removed 2026-12-21.
 - Needs: VS 2022 Build Tools with VCTools (compiles the Rust extension), Node 24.
 - Installed with the reviewed `install.ps1 -SkipService` (no auto-start task; that needs admin).
 
@@ -19,3 +19,4 @@ Close the window to stop. CLI: new PowerShell, `jarvis` (chat), `jarvis ask "...
 - `jarvis gui` frontend needs npm >= 11.19; system npm is 11.9. Fixed by running
   `npx -y npm@11 install --no-audit --no-fund` in `src\frontend`. Re-run that after `install.ps1 -Force` updates.
 - Not connected: Gmail/Calendar (`jarvis connect`). Hold off on the business Gmail; a small local model is easier to trick.
+- If `C:\Users\User\.ollama` is deleted, the Ollama app stops starting its server (missing id_ed25519). Fix: `winget install --id Ollama.Ollama -e --force`; models must be pulled again.
