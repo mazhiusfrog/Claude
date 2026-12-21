@@ -3,6 +3,9 @@
 Third-party: github.com/open-jarvis/OpenJarvis (Stanford, Apache 2.0). Installed 2026-12-21 on native Windows,
 replacing our own small Jarvis (removed in 86055a1). Nothing of ours to maintain here, only setup notes.
 
+## Status
+Parked 2026-12-21: works, but too slow on the RTX 3050 for the user; they use Claude instead. Still installed. Options if revisited: qwen3.5:4b (fits fully on GPU), or uninstall (~20 GB: OpenJarvis, Ollama + models, VS Build Tools).
+
 ## Use
 Double-click `C:\Users\User\Desktop\OpenJarvis.bat` (copy: `OpenJarvis.bat` here). Opens http://localhost:5173 (API on :8000).
 Close the window to stop. CLI: new PowerShell, `jarvis` (chat), `jarvis ask "..."`, `jarvis doctor`.
