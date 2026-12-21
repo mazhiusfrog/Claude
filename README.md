@@ -25,6 +25,13 @@ Project status, open issues and where everything lives: `webdesign/docs/PROJECT.
 ## Models
 Main chat (Opus) orchestrates and edits. Sonnet agents do research and code checks; Haiku does cheap repeated jobs (inbox). Pro plan: run agents in bursts, not nonstop.
 
-## Tools outside this repo
-- Voice listener (hands-free speech to Claude Code): `C:\Users\User\voice-listener` (`run.bat`, README there). Start Claude Code with `claude-voice` (`~/.local/bin/claude-voice`, runs it in tmux session `claude`) so speech arrives without focusing the window.
-- Connectors (claude.ai): Gmail (business account), Slack (`#agent-reports`, `#klientai`), Claude Docs. Sales setup: `webdesign/docs/SALES.md`.
+## Folder map (one folder per project)
+| Folder | What | GitHub |
+|---|---|---|
+| `~/projects/Claude` | Agent setup: skills, agents, rules, small tools | mazhiusfrog/Claude (public) |
+| `~/projects/Claude/tools/voice-listener` | Hands-free speech to Claude Code (runtime: `C:\Users\User\voice-listener`) | same |
+| `~/projects/webdesign` | Client websites, hosting, sales (`docs/SALES.md`) | mazhiusfrog/webdesign (private) |
+
+New project or task that outlives one chat: its own folder under `~/projects/<name>` (or `Claude/tools/<name>` for a small tool) with a short README, committed and pushed.
+
+Other: `claude-voice` (`~/.local/bin`) starts Claude Code in tmux session `claude`. Connectors (claude.ai): Gmail (business account), Slack (`#agent-reports`, `#klientai`), Claude Docs.
