@@ -38,6 +38,7 @@ Main chat (Opus) orchestrates and edits. Sonnet agents do research and code chec
 |---|---|---|
 | `~/projects/Claude` | Agent setup: skills, agents, rules, small tools | mazhiusfrog/Claude (public) |
 | `~/projects/Claude/tools/voice-listener` | Hands-free speech to Claude Code (runtime: `C:\Users\User\voice-listener`) | same |
+| `~/projects/Claude/tools/openjarvis` | Setup notes for OpenJarvis, the local assistant (runtime: `%LOCALAPPDATA%\OpenJarvis`) | same |
 | `~/projects/webdesign` | Client websites, hosting, sales (`docs/SALES.md`) | mazhiusfrog/webdesign (private) |
 
 New project or task that outlives one chat: its own folder under `~/projects/<name>` (or `Claude/tools/<name>` for a small tool) with a short README, committed and pushed.
