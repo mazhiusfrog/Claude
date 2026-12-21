@@ -14,6 +14,10 @@ Project status, open issues and where everything lives: `webdesign/docs/PROJECT.
 | **site-reviewer** (agent, main model) | Independent read-only review of a built site; reports blockers/majors/minors and a verdict |
 | **researcher** (agent, Sonnet) | Read-only web research with sources (tools, prices, laws, what others built) |
 | **lead-finder** (agent, Sonnet) | Finds and scores Kaunas businesses needing a website (webdesign docs/lead-scoring.md); legal channel per lead; review file in C:\Temp. Never contacts anyone |
+| **sample-builder** (agent, Sonnet) | Builds one prospect's sample site from public facts (harness design for car services); never deploys or contacts |
+| **follow-up** (agent, Sonnet) | Finds who is due for message 2/3 from the contact log + Gmail; Gmail drafts only |
+| **copywriter-lt** (agent, Sonnet) | Native-level Lithuanian (+ matching English) for sites and emails; suggests, no invented claims |
+| **local-seo** (agent, Sonnet) | Local Google visibility: site checks, Google Business Profile checklist, review-request text; read-only |
 | **bug-hunter** (agent, Sonnet) | Read-only bug check of code; ranked findings with file:line and fix |
 | **inbox-triage** (agent, Haiku) | Business Gmail: sorts client replies, writes drafts; never sends |
 | frontend-design | Distinctive visual design for new sites |
@@ -22,6 +26,9 @@ Project status, open issues and where everything lives: `webdesign/docs/PROJECT.
 | seo-audit, schema, site-architecture | SEO, structured data, page structure and URLs |
 | copywriting, cro | Page copy and conversion |
 | cold-email | Outreach to prospective clients |
+
+## Sales pipeline
+lead-finder → sample-builder → copywriter-lt + site-reviewer → owner approves → (deploy, email) → follow-up; inbox-triage watches replies; local-seo after a yes.
 
 ## Models
 Main chat (Opus) orchestrates and edits. Sonnet agents do research and code checks; Haiku does cheap repeated jobs (inbox). Pro plan: run agents in bursts, not nonstop.
