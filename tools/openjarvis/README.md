@@ -20,3 +20,6 @@ Close the window to stop. CLI: new PowerShell, `jarvis` (chat), `jarvis ask "...
   `npx -y npm@11 install --no-audit --no-fund` in `src\frontend`. Re-run that after `install.ps1 -Force` updates.
 - Not connected: Gmail/Calendar (`jarvis connect`). Hold off on the business Gmail; a small local model is easier to trick.
 - If `C:\Users\User\.ollama` is deleted, the Ollama app stops starting its server (missing id_ed25519). Fix: `winget install --id Ollama.Ollama -e --force`; models must be pulled again.
+- GPU speech (faster-whisper) failed with "cublas64_12.dll is not found": the venv had no CUDA libraries. Fixed 2026-12-21:
+  `uv pip install --python .venv\Scripts\python.exe nvidia-cublas-cu12 "nvidia-cudnn-cu12==9.*"` in `src`, and OpenJarvis.bat
+  puts `.venv\Lib\site-packages\nvidia\*\bin` on PATH. `uv sync` / `install.ps1 -Force` removes these packages: re-run the install after.
