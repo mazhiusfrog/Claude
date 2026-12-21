@@ -13,6 +13,7 @@ Project status, open issues and where everything lives: `webdesign/docs/PROJECT.
 | **site-project** (coordinator skill) | Runs a client website job: brief → structure → design → content → build → review → delivery, tracked in `clients/<slug>/STATUS.md` |
 | **site-reviewer** (agent, main model) | Independent read-only review of a built site; reports blockers/majors/minors and a verdict |
 | **researcher** (agent, Sonnet) | Read-only web research with sources (tools, prices, laws, what others built) |
+| **lead-finder** (agent, Sonnet) | Finds and scores Kaunas businesses needing a website (webdesign docs/lead-scoring.md); legal channel per lead; review file in C:\Temp. Never contacts anyone |
 | **bug-hunter** (agent, Sonnet) | Read-only bug check of code; ranked findings with file:line and fix |
 | **inbox-triage** (agent, Haiku) | Business Gmail: sorts client replies, writes drafts; never sends |
 | frontend-design | Distinctive visual design for new sites |
