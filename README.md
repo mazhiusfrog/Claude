@@ -18,6 +18,8 @@ Project status, open issues and where everything lives: `webdesign/docs/PROJECT.
 | **follow-up** (agent, Sonnet) | Finds who is due for message 2/3 from the contact log + Gmail; Gmail drafts only |
 | **copywriter-lt** (agent, Sonnet) | Native-level Lithuanian (+ matching English) for sites and emails; suggests, no invented claims |
 | **local-seo** (agent, Sonnet) | Local Google visibility: site checks, Google Business Profile checklist, review-request text; read-only |
+| **lt-translation** (skill) | Fiverr/Upwork translation order: draft, Lithuanian check, buyer message (side-income) |
+| **sell-item** (skill) | Photos of own items to Vinted/Skelbiu listings + tracker (side-income) |
 | **bug-hunter** (agent, Sonnet) | Read-only bug check of code; ranked findings with file:line and fix |
 | **inbox-triage** (agent, Haiku) | Business Gmail: sorts client replies, writes drafts; never sends |
 | frontend-design | Distinctive visual design for new sites |
@@ -40,6 +42,7 @@ Main chat (Opus) orchestrates and edits. Sonnet agents do research and code chec
 | `~/projects/Claude/tools/voice-listener` | Hands-free speech to Claude Code (runtime: `C:\Users\User\voice-listener`) | same |
 | `~/projects/Claude/tools/openjarvis` | Setup notes for OpenJarvis, the local assistant (runtime: `%LOCALAPPDATA%\OpenJarvis`) | same |
 | `~/projects/webdesign` | Client websites, hosting, sales (`docs/SALES.md`) | mazhiusfrog/webdesign (private) |
+| `~/projects/side-income` | Side income: Lithuanian translation gigs (Fiverr/Upwork), selling own items | mazhiusfrog/side-income (private) |
 
 New project or task that outlives one chat: its own folder under `~/projects/<name>` (or `Claude/tools/<name>` for a small tool) with a short README, committed and pushed.
 
